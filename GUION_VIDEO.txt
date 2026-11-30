@@ -1,0 +1,15 @@
+GUION PARA EL VIDEO - GYMTRACK
+
+Hola, voy a presentar mi proyecto integrador de Programación IV, que se llama GymTrack.
+
+La aplicación sirve para organizar una rutina de gimnasio. Permite cargar ejercicios, elegir el grupo muscular, poner las series y repeticiones y seleccionar el día de entrenamiento.
+
+En la pantalla principal aparecen tres contadores: ejercicios cargados, completados y pendientes. Elegí un diseño con tonos azules y claros para que sea simple y cómodo de usar.
+
+Ahora voy a mostrar cómo funciona. Desde el formulario puedo agregar un ejercicio y, cuando lo guardo, aparece en la lista. También puedo marcarlo como realizado, editarlo o eliminarlo. Además, puedo buscar ejercicios por nombre y filtrar los que ya hice o los que me faltan.
+
+El proyecto está hecho con HTML, CSS y JavaScript. En JavaScript usé dos clases. La primera es Ejercicio, que guarda los datos de cada actividad. La segunda es GestorRutina, que administra todos los ejercicios y permite agregarlos, buscarlos, modificarlos y eliminarlos.
+
+También utilicé getters y setters para controlar los datos de los objetos. Y usé localStorage para que la rutina quede guardada aunque cierre o actualice la página.
+
+Para terminar, GymTrack permite organizar los entrenamientos y llevar un registro sencillo del progreso. Gracias por ver el video.
